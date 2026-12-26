@@ -1,0 +1,26 @@
+{
+  "base": {
+    "fit": {
+      "vertices": 52778,
+      "updates": 20,
+      "clipSegment": 1055540
+    },
+    "partial": {
+      "vertices": 52778,
+      "updates": 20,
+      "clipSegment": 1055540
+    }
+  },
+  "patch": {
+    "fit": {
+      "vertices": 52778,
+      "updates": 20,
+      "clipSegment": 0
+    },
+    "partial": {
+      "vertices": 52778,
+      "updates": 20,
+      "clipSegment": 1055540
+    }
+  }
+}

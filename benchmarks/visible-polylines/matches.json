@@ -1,0 +1,635 @@
+{
+  "chromium": {
+    "version": "161.0.8219.4",
+    "edges": {
+      "shapes": 1500,
+      "counts": {
+        "inside": 500,
+        "crossingBounds": 510,
+        "outside": 461,
+        "empty": 29,
+        "noClip": 123
+      },
+      "checks": 4500,
+      "sha256": "9177d400944da190482a86be10debf9e83ec5366cb7a31b1707b5b1461d359c6"
+    },
+    "SVG": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "54eb88b025fbc4afb2d3b06810a94a68e55cf6108ab53a2a2cff8f6fdd076045",
+        "png": "db28aa01a546e2220102130ac6abb88889e9f960b078756ac90610c03ed40357"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "5c85ad1d010872475359b69bd062350c67221f2ea4dde0d27ec569574a827571",
+        "png": "0ed406281a6c12de2d5c082380a4ef9518d54b6ecc8b524a8e7d5ad4f9e17bcb"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "e722500f3836f5f24019c4b8a4693adecba015976910585474d0e18444c75947",
+        "png": "1acfe96ebebaff6f2eeb46ebf950ad8864141ce32c28a6b44832d56158aa327d"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "54eb88b025fbc4afb2d3b06810a94a68e55cf6108ab53a2a2cff8f6fdd076045",
+        "png": "db28aa01a546e2220102130ac6abb88889e9f960b078756ac90610c03ed40357"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "938fa0f6965b94f6da7f87764bd233f87caa050d278f436171ce9aac5b860bb8",
+        "png": "841fc02e28a0cbda9c1ca0d680c616db30b656cdad255436e967c1702e9a7f8f"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "54eb88b025fbc4afb2d3b06810a94a68e55cf6108ab53a2a2cff8f6fdd076045",
+        "png": "db28aa01a546e2220102130ac6abb88889e9f960b078756ac90610c03ed40357"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "54eb88b025fbc4afb2d3b06810a94a68e55cf6108ab53a2a2cff8f6fdd076045",
+        "png": "db28aa01a546e2220102130ac6abb88889e9f960b078756ac90610c03ed40357"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "ff3e84a089c99c2b38b4e21a19f2b9226cec7d2e0c5cd10cba4f80d5513996ad",
+        "png": "3efa212a826d83c01a57ea817668a8a0a0beae0cf554c1f35aed570942de59c3"
+      }
+    ],
+    "Canvas": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "2def61977301dcb7321e17e0c2e97f099719bc36c396feaa6dadab6cebf5ea1c",
+        "png": "4e5cf9e2db8ddfac212edde9f47ff33ccd26d204714ab28fb7ea022013271159"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "3ce47058d1c6b771d845a9604ef4b8f15fa94e4f853a6ee0e6cc24d9eb0c0f4f",
+        "png": "48e2dad5e3ed2b5fec54fb30e65dd4928b418317fef09857464625702d680583"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "944b359d1128072fc0798636941023a006f9b058696b92f5b57b5fb3b36819dc",
+        "png": "d10a167d8d4224ef63e706b2225f192458b78f1990d512a8c7e4066afe0ef275"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "2def61977301dcb7321e17e0c2e97f099719bc36c396feaa6dadab6cebf5ea1c",
+        "png": "4e5cf9e2db8ddfac212edde9f47ff33ccd26d204714ab28fb7ea022013271159"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "0277628cfeadc7eb21f4eb245f910a941a92943524b33da27a3bea8d06252543",
+        "png": "aea0b1a3e95e5686980ede1d61dfdc80b7edaeca9c7cdccb02cb225bd591e028"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "2def61977301dcb7321e17e0c2e97f099719bc36c396feaa6dadab6cebf5ea1c",
+        "png": "4e5cf9e2db8ddfac212edde9f47ff33ccd26d204714ab28fb7ea022013271159"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "2def61977301dcb7321e17e0c2e97f099719bc36c396feaa6dadab6cebf5ea1c",
+        "png": "4e5cf9e2db8ddfac212edde9f47ff33ccd26d204714ab28fb7ea022013271159"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "c9a4f6002560a4ca7cc458bbdc92f3b1962f460595361feedaba61703325361a",
+        "png": "3efa212a826d83c01a57ea817668a8a0a0beae0cf554c1f35aed570942de59c3"
+      }
+    ]
+  },
+  "firefox": {
+    "version": "162.0.1",
+    "edges": {
+      "shapes": 1500,
+      "counts": {
+        "inside": 500,
+        "crossingBounds": 510,
+        "outside": 461,
+        "empty": 29,
+        "noClip": 123
+      },
+      "checks": 4500,
+      "sha256": "9177d400944da190482a86be10debf9e83ec5366cb7a31b1707b5b1461d359c6"
+    },
+    "SVG": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "0029458df7e54261dbeaccffa45a750bfca8d0c5aae074858faf640843fdfbbf",
+        "png": "5f7829d370c316eeee8573d8883c15282a2d2bac17d1ab12de8f13f3a04baf7e"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "f5713c965e36f66f04f15062d75d0295aa26adb2310a160701d2043cd13c82eb",
+        "png": "55e461ba311273ca6aff8f0979d53748fe16aba0375367b5fd79418dad448cfb"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "bef89ff87f1b9436d5304d1249806283f70fdca453f0f86e60cc0a33a437d095",
+        "png": "1ef14a2cba7f457576a599b6f4b12ad03c7c11186da1dabf6f0ed8c2ca7fae9f"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "0029458df7e54261dbeaccffa45a750bfca8d0c5aae074858faf640843fdfbbf",
+        "png": "5f7829d370c316eeee8573d8883c15282a2d2bac17d1ab12de8f13f3a04baf7e"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "af1013d3c8ecc916dade81efbd43882be1f5fad540635f172b61cbe7a76de6b6",
+        "png": "187b3a73a01cd78c998622b3f613655da1122caf9a7aaa59ecec48321d0405ea"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "0029458df7e54261dbeaccffa45a750bfca8d0c5aae074858faf640843fdfbbf",
+        "png": "5f7829d370c316eeee8573d8883c15282a2d2bac17d1ab12de8f13f3a04baf7e"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "0029458df7e54261dbeaccffa45a750bfca8d0c5aae074858faf640843fdfbbf",
+        "png": "5f7829d370c316eeee8573d8883c15282a2d2bac17d1ab12de8f13f3a04baf7e"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "ff3e84a089c99c2b38b4e21a19f2b9226cec7d2e0c5cd10cba4f80d5513996ad",
+        "png": "4e5e5abf40ac4060007b6958f2aed7c99c8433a4369a8d4fefe7fe98ce655dba"
+      }
+    ],
+    "Canvas": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "c2db93a78f5f3826dbb0d71fa32a4a6a85b80b00b853664eb2a97f99fee503f3",
+        "png": "e27108c63bdf3eff5de21ab312ad43a50519d800a97c01fc5621648e1545f07e"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "b0a40a90290ae64c58c239b4374153ea6501f8730e300d413157a2518080d442",
+        "png": "c3577d36ef9f600ed67b40bb3c2511beca97ce856acf0810ddbc069f47dfaac2"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "74be3fd9a26d02eca7c98bcaf4a9679098dd4e31ecd9e48c96a21886f5527a79",
+        "png": "31c181f84f51d837edff36f1314bef474a704df489dbd8656f8321e2f9ca40c7"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "c2db93a78f5f3826dbb0d71fa32a4a6a85b80b00b853664eb2a97f99fee503f3",
+        "png": "e27108c63bdf3eff5de21ab312ad43a50519d800a97c01fc5621648e1545f07e"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "3bbabf608f8c8581eb222cda3a0c2c383d60c396995d28c48859bbe500159782",
+        "png": "d79127889ff0fbbe8552a3df2f25d1dba6a1cf549588a6b83837bfcefaf86631"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "c2db93a78f5f3826dbb0d71fa32a4a6a85b80b00b853664eb2a97f99fee503f3",
+        "png": "e27108c63bdf3eff5de21ab312ad43a50519d800a97c01fc5621648e1545f07e"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "c2db93a78f5f3826dbb0d71fa32a4a6a85b80b00b853664eb2a97f99fee503f3",
+        "png": "e27108c63bdf3eff5de21ab312ad43a50519d800a97c01fc5621648e1545f07e"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "c9a4f6002560a4ca7cc458bbdc92f3b1962f460595361feedaba61703325361a",
+        "png": "4e5e5abf40ac4060007b6958f2aed7c99c8433a4369a8d4fefe7fe98ce655dba"
+      }
+    ]
+  },
+  "webkit": {
+    "version": "27.2",
+    "edges": {
+      "shapes": 1500,
+      "counts": {
+        "inside": 500,
+        "crossingBounds": 510,
+        "outside": 461,
+        "empty": 29,
+        "noClip": 123
+      },
+      "checks": 4500,
+      "sha256": "9177d400944da190482a86be10debf9e83ec5366cb7a31b1707b5b1461d359c6"
+    },
+    "SVG": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "db8459183acc1153236f6d3b680879980d5a0a35e75082cc39c13afce0c29791",
+        "png": "1e2a42b9c5e6bfa53ad06aad2fadbb198357a936144629ffab82a2c92c12a201"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "b275dfbf5cfb17689978a21c03d175a3bef0520f699a2ad9cfcaa6dd5529ad3a",
+        "png": "6fcb8cc13cbbf786143a50abd254f4ca5473b11894b4d0d7d70ea0abdbf7e064"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "0efa60818993f6997d081721152130d467464bdde80be42b6e46524e618527b7",
+        "png": "f5487c0164a42bf5bc53c31a27422a59bd633bb5109c5ba42ca007871b078121"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "db8459183acc1153236f6d3b680879980d5a0a35e75082cc39c13afce0c29791",
+        "png": "1e2a42b9c5e6bfa53ad06aad2fadbb198357a936144629ffab82a2c92c12a201"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "efdf5e03e68303e8bcde783f7b5f187db0eed84e22adca60da059d8b3ef33063",
+        "png": "76102625ee16d262c36d793f0bf95289c2dbaa098944571655189f6e8007b28b"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "db8459183acc1153236f6d3b680879980d5a0a35e75082cc39c13afce0c29791",
+        "png": "1e2a42b9c5e6bfa53ad06aad2fadbb198357a936144629ffab82a2c92c12a201"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "db8459183acc1153236f6d3b680879980d5a0a35e75082cc39c13afce0c29791",
+        "png": "1e2a42b9c5e6bfa53ad06aad2fadbb198357a936144629ffab82a2c92c12a201"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "ff3e84a089c99c2b38b4e21a19f2b9226cec7d2e0c5cd10cba4f80d5513996ad",
+        "png": "8494134a0ec80563d1c0d3b914dae44b41d634faccdabe9b148e89db90de6eb6"
+      }
+    ],
+    "Canvas": [
+      {
+        "op": "fit",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "621d1a869884a6bc847f38448effaba5c050c9fa9aac95a51f9e6176f0bc73d7",
+        "png": "c62470145c7024f032889602dea6f22243ec8d18fab828fb8a7f2e6e92e4b7eb"
+      },
+      {
+        "op": "pan",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "b192e6d5e43de2273b642977ef1357281491a86a9016c339e7373ef27059663c",
+        "png": "68217e2c6aeac4f5a7e0ba9193df06a0026dfc10cca63c6ee0f7aaabdf67fd1c"
+      },
+      {
+        "op": "edge",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          202
+        ],
+        "geometryAndPicking": "e64e7bd776cf64c2896329f027a1fec47d8ae5546a4a24ca47609b002e7a6e1b",
+        "png": "c71948897807abfdac2758b9d8290477999dd02690d5c27fa951d20bfd63f1a5"
+      },
+      {
+        "op": "back",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "621d1a869884a6bc847f38448effaba5c050c9fa9aac95a51f9e6176f0bc73d7",
+        "png": "c62470145c7024f032889602dea6f22243ec8d18fab828fb8a7f2e6e92e4b7eb"
+      },
+      {
+        "op": "zoom",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          275,
+          13,
+          67
+        ],
+        "geometryAndPicking": "5eb566434c86ca653100bd1331f72d2f380760b9f29347a7cab8cb3e31b70637",
+        "png": "a17f5490787d4d4540ed6dfc8a3cb55c581d2c0c5e232ec5005571ac74f8e114"
+      },
+      {
+        "op": "reset",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "621d1a869884a6bc847f38448effaba5c050c9fa9aac95a51f9e6176f0bc73d7",
+        "png": "c62470145c7024f032889602dea6f22243ec8d18fab828fb8a7f2e6e92e4b7eb"
+      },
+      {
+        "op": "redraw",
+        "inside": true,
+        "rings": [
+          52778
+        ],
+        "lengths": [
+          209
+        ],
+        "geometryAndPicking": "621d1a869884a6bc847f38448effaba5c050c9fa9aac95a51f9e6176f0bc73d7",
+        "png": "c62470145c7024f032889602dea6f22243ec8d18fab828fb8a7f2e6e92e4b7eb"
+      },
+      {
+        "op": "away",
+        "inside": false,
+        "rings": [
+          52778
+        ],
+        "lengths": [],
+        "geometryAndPicking": "c9a4f6002560a4ca7cc458bbdc92f3b1962f460595361feedaba61703325361a",
+        "png": "8494134a0ec80563d1c0d3b914dae44b41d634faccdabe9b148e89db90de6eb6"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "browser": "161.0.8219.4",
+  "points": 52778,
+  "cases": [
+    {
+      "renderer": "SVG",
+      "zoom": 3,
+      "total": 26.40000000037253,
+      "visits": 100,
+      "counts": {
+        "_clipPoints": {
+          "ms": 1.099999999627471,
+          "calls": 100
+        },
+        "_simplifyPoints": {
+          "ms": 19.799999998882413,
+          "calls": 100
+        },
+        "_updatePath": {
+          "ms": 3.3000000044703484,
+          "calls": 100
+        },
+        "_update": {
+          "ms": 24.500000001862645,
+          "calls": 100
+        }
+      },
+      "parts": 1,
+      "points": 209,
+      "ringLengths": [
+        52778
+      ]
+    },
+    {
+      "renderer": "SVG",
+      "zoom": 4,
+      "total": 111.40000000037253,
+      "visits": 0,
+      "counts": {
+        "_clipPoints": {
+          "ms": 71.80000000074506,
+          "calls": 100
+        },
+        "_simplifyPoints": {
+          "ms": 31.50000000372529,
+          "calls": 100
+        },
+        "_updatePath": {
+          "ms": 4.699999995529652,
+          "calls": 100
+        },
+        "_update": {
+          "ms": 108.09999999962747,
+          "calls": 100
+        }
+      },
+      "parts": 3,
+      "points": 355,
+      "ringLengths": [
+        52778
+      ]
+    },
+    {
+      "renderer": "Canvas",
+      "zoom": 3,
+      "total": 25,
+      "visits": 100,
+      "counts": {
+        "_clipPoints": {
+          "ms": 0,
+          "calls": 100
+        },
+        "_simplifyPoints": {
+          "ms": 21.400000002235174,
+          "calls": 100
+        },
+        "_updatePath": {
+          "ms": 1.099999999627471,
+          "calls": 200
+        },
+        "_update": {
+          "ms": 21.800000002607703,
+          "calls": 100
+        }
+      },
+      "parts": 1,
+      "points": 209,
+      "ringLengths": [
+        52778
+      ]
+    },
+    {
+      "renderer": "Canvas",
+      "zoom": 4,
+      "total": 106.40000000037253,
+      "visits": 0,
+      "counts": {
+        "_clipPoints": {
+          "ms": 69.20000001229346,
+          "calls": 100
+        },
+        "_simplifyPoints": {
+          "ms": 31.499999986961484,
+          "calls": 100
+        },
+        "_updatePath": {
+          "ms": 2.0000000037252903,
+          "calls": 200
+        },
+        "_update": {
+          "ms": 100.99999999813735,
+          "calls": 100
+        }
+      },
+      "parts": 3,
+      "points": 355,
+      "ringLengths": [
+        52778
+      ]
+    }
+  ]
+}
