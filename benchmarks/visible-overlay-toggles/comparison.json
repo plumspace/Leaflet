@@ -1,0 +1,113 @@
+{
+  "chromium": {
+    "version": "161.0.8219.4",
+    "base": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        }
+      }
+    },
+    "patch": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": true,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": true,
+          "a": true,
+          "b": true
+        }
+      }
+    }
+  },
+  "firefox": {
+    "version": "162.0.1",
+    "base": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        }
+      }
+    },
+    "patch": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": true,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": true,
+          "a": true,
+          "b": true
+        }
+      }
+    }
+  },
+  "webkit": {
+    "version": "27.2",
+    "base": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": false,
+          "a": false,
+          "b": true
+        }
+      }
+    },
+    "patch": {
+      "actions": 512,
+      "traceLength": 823,
+      "digest": "b6a26fdc6c538151ec77fe5b0f5b2e178b38e450df037e9cd8c6e544897e52cd",
+      "focus": {
+        "beforeSpace": {
+          "focused": true,
+          "a": false,
+          "b": true
+        },
+        "afterSpace": {
+          "focused": true,
+          "a": true,
+          "b": true
+        }
+      }
+    }
+  }
+}

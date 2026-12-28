@@ -1,0 +1,139 @@
+{
+  "environment": {
+    "os": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "cpu": "AMD Ryzen 5 7600 6-Core Processor",
+    "logicalCpus": 12,
+    "ramGiB": 31,
+    "node": "v24.24.0",
+    "playwright": "1.66.1",
+    "engine": "chromium",
+    "version": "161.0.8219.4",
+    "leaflet": "2.0.0-beta.6",
+    "fixtureSHA256": "49f93e9ca3a034dbff69578bf935e5fd5dcbe419f0ce9dd2030f8b0d405f4ee6"
+  },
+  "checks": {
+    "one": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 2,
+      "visiblePaths": 1,
+      "outputSHA256": "65a457b4b6e0a0f8aa09d1622f081d2d9de7525597420c213acdb0f5edfd8ce6"
+    },
+    "group-4": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 8,
+      "visiblePaths": 4,
+      "outputSHA256": "bbca4c0d66b02afc983d56f7be0c5d87159d6aaa970a14e5156b89f37f9eba8f"
+    },
+    "one-of-52": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 2,
+      "visiblePaths": 1,
+      "outputSHA256": "a5632290982f96ec26ee25f2624b69ed7aad51bdb20cab65876b57823d7b5984"
+    },
+    "group-52": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 104,
+      "visiblePaths": 52,
+      "outputSHA256": "e4791bf89b3029b531dcedc3a4d17c8a93c22fbd5f6898121110ab6e4194bfa1"
+    },
+    "with-base-52": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 104,
+      "visiblePaths": 52,
+      "outputSHA256": "b7d0cc032ef39c1f1c31d0dd70d1fb83a74552046c3fa7213ac3291fc330d90d"
+    },
+    "collapsed-52": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 104,
+      "eventCount": 104,
+      "visiblePaths": 52,
+      "outputSHA256": "e4791bf89b3029b531dcedc3a4d17c8a93c22fbd5f6898121110ab6e4194bfa1"
+    },
+    "empty-100": {
+      "inputsBuiltOnAdd": 0,
+      "inputsBuiltOnRemove": 0,
+      "inputsBuiltIncludingExpand": 0,
+      "eventCount": 200,
+      "visiblePaths": 0,
+      "outputSHA256": "0f72111c43cc2c8b3aa08cb4fe2ddd8706a8aa706107e2c2c8a853754dc4ac7e"
+    }
+  },
+  "samples": {
+    "scenario": "group-52",
+    "cycles": 40,
+    "msPerCycleInstrumented": 1.9825000002980233,
+    "intervalUs": 500,
+    "total": 82,
+    "inclusive": {
+      "LayersControl._onLayerChange": 16,
+      "LayersControl._update": 0,
+      "LayersControl._addItem": 0,
+      "LayersControl._checkDisabledLayers": 6,
+      "flush": 8,
+      "(garbage collector)": 3
+    },
+    "topSelf": [
+      [
+        "flush",
+        8
+      ],
+      [
+        "LayersControl._onLayerChange",
+        8
+      ],
+      [
+        "latLngToPoint",
+        8
+      ],
+      [
+        "(anonymous)",
+        7
+      ],
+      [
+        "num",
+        6
+      ],
+      [
+        "LayersControl._checkDisabledLayers",
+        6
+      ],
+      [
+        "eachLayer",
+        4
+      ],
+      [
+        "(program)",
+        3
+      ],
+      [
+        "hasLayer",
+        3
+      ],
+      [
+        "_projectLatlngs",
+        3
+      ],
+      [
+        "(garbage collector)",
+        3
+      ],
+      [
+        "remove",
+        3
+      ]
+    ]
+  }
+}
